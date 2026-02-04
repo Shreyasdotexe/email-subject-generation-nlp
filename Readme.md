@@ -1,86 +1,92 @@
-Email Subject Generation NLP
+Email Subject Generation using T5
 
-A transformer-based project to generate personalized email subject lines from email bodies using a fine-tuned T5 model.
+A transformer-based NLP project that generates personalized and meaningful email subject lines from email bodies using a fine-tuned T5 model.
 
-Project Overview
+Overview
 
-This repository contains code for building, training, evaluating, and using a model that automatically generates meaningful and catchy subject lines from email bodies.
+This project builds, trains, and evaluates a sequence-to-sequence transformer model for automatic email subject line generation.
 
-The project fine-tunes the T5-small transformer model on the Enron email dataset and evaluates performance using BLEU and ROUGE scores.
+The model is fine-tuned on the Enron email dataset using the T5-small architecture and evaluated using BLEU and ROUGE metrics.
 
-Repository Structure
+Features
 
+Data preprocessing for raw .subject files
+
+Fine-tuning of T5-small for text generation
+
+Model evaluation using BLEU and ROUGE
+
+Inference pipeline for generating subject lines from new emails
+
+Project Structure
 email-subject-generation-nlp/
-
-dataset/
-
-enron_subject_line/
-
-processed/
-
-models/
-
-src/
-
-data_process.py
-
-train_model.py
-
-evaluate_model.py
-
-inference.py
-
-requirements.txt
-
-README.md
-
-What It Does
-
-• Cleans and preprocesses raw .subject files
-• Trains a T5 model for email subject generation
-• Evaluates model performance using BLEU and ROUGE
-• Generates subject lines from new email bodies
-
-How To Run
-
-Data Processing
-Run: python src/data_process.py
-
-Training
-Run: python src/train_model.py
-
-Evaluation
-Run: python src/evaluate_model.py
-
-Inference
-Run: python src/inference.py
+│
+├── dataset/              # Raw and processed datasets (ignored in Git)
+├── models/               # Trained model checkpoints (ignored in Git)
+├── notebooks/            # EDA and experimentation notebooks
+├── src/                  # Core source code
+│   ├── data_process.py
+│   ├── train_model.py
+│   ├── evaluate_model.py
+│   └── inference.py
+│
+├── requirements.txt
+└── README.md
 
 Installation
 
-Install dependencies using:
+Clone the repository:
+
+git clone https://github.com/Shreyasdotexe/email-subject-generation-nlp.git
+cd email-subject-generation-nlp
+
+
+Install dependencies:
+
 pip install -r requirements.txt
+
+How to Run
+1️⃣ Data Processing
+python src/data_process.py
+
+2️⃣ Training
+python src/train_model.py
+
+3️⃣ Evaluation
+python src/evaluate_model.py
+
+4️⃣ Inference
+python src/inference.py
 
 Example
 
-Input:
+Input Email Body
+
 Please find attached the financial projections for next quarter. Let me know your thoughts.
 
-Generated Output:
-Next Quarter Projections Review.
+Generated Subject Line
+
+Next Quarter Projections Review
 
 Evaluation Metrics
 
-• BLEU Score
-• ROUGE-1
-• ROUGE-2
-• ROUGE-L
+BLEU Score
+
+ROUGE-1
+
+ROUGE-2
+
+ROUGE-L
 
 Future Improvements
 
-• Upgrade to larger T5 models
-• Add personalization features
-• Deploy as an API
-• Build a simple web interface
+Upgrade to larger T5 variants
+
+Add personalization signals
+
+Deploy as an API (FastAPI / Flask)
+
+Build a simple web interface
 
 Author
 
