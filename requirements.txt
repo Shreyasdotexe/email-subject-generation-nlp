@@ -1,0 +1,28 @@
+# Basic dependencies
+numpy
+pandas
+matplotlib
+seaborn
+
+# NLP libraries
+nltk
+spacy
+gensim
+scikit-learn
+
+# Deep learning & Transformers
+torch
+transformers
+sentencepiece
+
+# Text processing
+tqdm
+regex
+beautifulsoup4
+
+# Model saving/loading
+joblib
+
+# Web API (if needed for inference)
+flask
+streamlit

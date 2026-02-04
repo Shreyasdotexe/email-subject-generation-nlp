@@ -1,0 +1,23 @@
+# Mac
+.DS_Store
+
+# environments
+venv/
+.env/
+
+# ML artifacts
+*.pt
+*.bin
+*.ckpt
+*.h5
+models/
+model/
+checkpoints/
+
+# data
+dataset/
+data/
+outputs/
+
+# junk
+allfiles.txt
