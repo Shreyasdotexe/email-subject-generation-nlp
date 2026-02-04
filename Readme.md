@@ -20,23 +20,24 @@ The model is fine-tuned on the **Enron email dataset** using the **T5-small** ar
 - Inference pipeline for generating subject lines from new emails  
 
 ---
-
 ## Project Structure
 
+```
 email-subject-generation-nlp/
 │
-├── dataset/ # Raw and processed datasets (ignored in Git)
-├── models/ # Trained model checkpoints (ignored in Git)
-├── notebooks/ # EDA and experimentation notebooks
-├── src/ # Core source code
-│ ├── data_process.py
-│ ├── train_model.py
-│ ├── evaluate_model.py
-│ └── inference.py
+├── dataset/              # Raw and processed datasets (ignored in Git)
+├── models/               # Trained model checkpoints (ignored in Git)
+├── notebooks/            # EDA and experimentation notebooks
+├── src/                  # Core source code
+│   ├── data_process.py
+│   ├── train_model.py
+│   ├── evaluate_model.py
+│   └── inference.py
 │
 ├── requirements.txt
 └── README.md
----
+```
+
 
 ## Installation
 
@@ -116,3 +117,4 @@ python src/inference.py
 ## Author
 
 **Shreyas Kshirsagar**
+
